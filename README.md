@@ -2,9 +2,10 @@
 Hi 👋 My name is Richard Liao.
 --------------
 
-Bachelors of Computer Science @wilfrid laurier university
+Masters of Computer Science @ Georgia Tech
 
-Previously worked at Dayforce and CIBC CM
+PM @ Tesla
+Prev Product @ Simplii Financial, Software Engineer @ Dayforce
 
 **Work: 💼** 
 
