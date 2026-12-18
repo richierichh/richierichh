@@ -5,7 +5,8 @@ Hi 👋 My name is Richard Liao.
 Masters of Computer Science @ Georgia Tech
 
 PM @ Tesla
-Prev Product @ Simplii Financial, Software Engineer @ Dayforce
+* Prev Product @ Simplii Financial
+* Software Engineer @ Dayforce
 
 **Work: 💼** 
 
