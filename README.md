@@ -11,7 +11,6 @@ Prev Product @ Simplii Financial, Software Engineer @ Dayforce
 
 *   🌍  I'm based in Toronto
 *   🖥️  See my website at [My Website](https://richardliao.ca)
-*   ✉️  You can contact me at my work email [liaorichard221@gmail.com](mailto:liaorichard221@gmail.com) or school email  [liao3480@mylaurier.ca](mailto:liao3480@mylaurier.ca)
 *   🧠  I'm currently learning Typescript and full stack development
 ### Skills
 
